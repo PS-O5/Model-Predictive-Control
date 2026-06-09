@@ -2,6 +2,7 @@
 # 1. CMake & Build Directories
 # -----------------------------------------------------------------------------
 build/
+build_*/
 CMakeCache.txt
 CMakeFiles/
 CMakeScripts/
