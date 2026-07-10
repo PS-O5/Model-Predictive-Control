@@ -1,4 +1,4 @@
-# OMEGA-1: Bare-Metal Model Predictive Control
+# OMEGA-1: Bare-Metal Model Predictive Control (Focused on Masters Thesis, will return shortly)
 
 OMEGA-1 is a deterministic, constrained Model Predictive Control (MPC) engine designed for safety-critical embedded systems. Running on an STM32H743 (ARM Cortex-M7) at 400 MHz, the solver guarantees a strictly bounded Worst-Case Execution Time (WCET) by replacing unpredictable interior-point methods with a fixed-iteration Fast Gradient Method (FGM).
 
